@@ -1,0 +1,1 @@
+This project contains practical Uses Case of Spark exploring big data Streaming.
